@@ -11,10 +11,11 @@ Standard SonarQube features are available [here](http://www.sonarsource.com/prod
 [[img/feature2.png]]
 
 #### Generation of Abstract Syntax Tree from the DF file
-Execution of rules on AST, such as:
-Character fields defined with a default SQL width
-Field naming based on regular expressions
-Too many indexes on a table
+
+* Execution of rules on AST, such as:
+* Character fields defined with a default SQL width
+* Field naming based on regular expressions
+* Too many indexes on a table
 [[img/feature3.png]]
 
 #### Ability to add custom rules and report issues in SonarQube
