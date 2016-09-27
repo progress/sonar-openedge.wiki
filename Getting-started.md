@@ -1,20 +1,27 @@
 The OpenEdge plugin is only compatible with the LTS version 5.6.
+
 A quick installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Get+Started+in+Two+Minutes).
+
 The full installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Installing+the+Server).
+
 A server ID is mandatory to execute the commercial rules, so follow the [instructions](http://docs.sonarqube.org/display/SONAR/Server+ID) to generate a server ID. If you don't plan to execute commercial rules, you can safely skip this step.
 
 When SonarQube 5.6 is up and running, you can download and install those three plugins :
 * OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest
 * [Generic Coverage plugin](http://docs.sonarqube.org/display/PLUG/Generic+Test+Coverage)
+
 Installation is done by dropping the JAR files in `$SONAR_HOME/extensions/downloads`. After restarting SonarQube, you should see the plugins in the Update Center :
+[[img/updatecenter.png]]
 
 In order to get an evaluation licence, please send an email to contact@riverside-software.fr with:
-Your name and contact details
-Your company name
-The server ID
+* Your name and contact details
+* Your company name
+* The server ID
+
 You'll receive an answer in the next 24 hours.
 
 ### Build process using Ant and PCT
+
 The OpenEdge plugins only work if you build your applications using Ant and PCT, as they expect a specific directory structure for the build directories. Describing how to setup Ant and PCT builds is out of the scope of this document.
 Enabling debugListing is only required if you have unit tests and want to have code coverage metrics.
 
@@ -29,7 +36,9 @@ Enabling debugListing is only required if you have unit tests and want to have c
 ```
 
 #### Second step - Copy debug listing (for code coverage)
+
 Debug listing files are first copied to a different directory, and line numbers removed :
+
 ```xml
 <mkdir dir="srcDbg" />
 <copy toDir="srcDbg">
