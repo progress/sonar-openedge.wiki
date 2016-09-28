@@ -34,11 +34,11 @@ Standard SonarQube features are available [here](http://www.sonarsource.com/prod
 
 #### Code duplication detection, taking into account formatting differences, keyword abbreviations, comments and so on:
 
-[[img/feature8.png]]
+[[img/feature8-1.png]] [[img/feature8-2.png]] [[img/feature8-3.png]]
 
 #### Code coverage, in order to keep track of what unit tests are really testing:
 
-[[img/feature9.png]]
+[[img/feature9-1.png]] [[img/feature9-2.png]]
 
 #### Cross-reference (XREF) files parsing, and issues reporting:
 
