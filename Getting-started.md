@@ -1,4 +1,4 @@
-### SonarQube installation
+## SonarQube installation
 
 * A quick installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Get+Started+in+Two+Minutes).
 * The full installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Installing+the+Server).
@@ -7,7 +7,7 @@
 When SonarQube 5.6 is up and running, you can download and install the OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest. Installation is done by dropping the JAR files in `$SONAR_HOME/extensions/downloads`. After having restarting SonarQube, you should see the plugins in the Update Center :
 [[img/updatecenter.png]]
 
-### Getting an evaluation licence for the commercial rules
+## Getting an evaluation licence for the commercial rules
 
 A server ID is mandatory to execute the commercial rules, so follow the [instructions](http://docs.sonarqube.org/display/SONAR/Server+ID) to generate a server ID. If you don't plan to execute commercial rules, you can safely skip this step.
 
@@ -18,11 +18,11 @@ In order to get an evaluation licence, please send an email to contact@riverside
 
 You'll receive an answer in the next 24 hours.
 
-### Build process using Ant and PCT
+## Build process using Ant and PCT
 
 The OpenEdge plugins only work if you build your applications using Ant and PCT, as they expect a specific directory structure for the build directories. Describing how to setup Ant and PCT builds is out of the scope of this document.
 
-#### First step - Standard compilation
+### First step - Build
  
 ```xml
 <PCTCompile destdir="build" listing="true" xmlXref="true" keepXref="true" relativePaths="true">
@@ -32,7 +32,7 @@ The OpenEdge plugins only work if you build your applications using Ant and PCT,
 </PCTCompile>
 ```
 
-#### Unit tests
+### Second step - Unit tests
 You can use any framework to execute unit tests, but getting code coverage requires generating profiler output. This can achieved with the Profiler attribute in PCT :
 ```xml
 <!-- A simple example using PCTRun, but you can use ABLUnit, ProUnit or OEUnit -->
@@ -44,14 +44,14 @@ You can use any framework to execute unit tests, but getting code coverage requi
 ```
 This example will generate a profiler file (including coverage information) for each session in the `profiler` directory.
 
-#### Executing SonarRunner or Sonar Ant task
+### Third step - Execute SonarRunner or Sonar Ant task
 
 Write a .properties file in order to describe the project to SonarQube:
 
 ```
-sonar.projectKey=companyName:projectKey
-sonar.projectName=Project name
-sonar.projectVersion=1                          # Or use your Continuous Integration build number
+sonar.projectKey=companyName:projectKey         # Unique key for SQ
+sonar.projectName=Project name                  # Display name in SQ
+sonar.projectVersion=x.y.z                      #
 sonar.projectDescription=...
 sonar.sources=dump,src/openedge                 # Comma-separated list of directories - Dump contains .df files, and src/openedge contains source code
 sonar.exclusions=src/procedures/sample/excl/**  # Comma-separated list of patterns to be excluded
@@ -66,23 +66,7 @@ sonar.cpd.exclusions=dump/**                    # No Copy-Paste Detection on DF 
 sonar.oe.cpd.debug=false                        # Set to true to generate token listing in .tokens subdirectory
 sonar.oe.proparse.debug=false                   # Set to true to generate AST for each file in .proparse subdirectory
 # sonar.oe.file.suffixes=p,w,t                  # Default extensions are .p, .w, .i and .cls. Use this option if you have additional extensions to analyze
-```
-
-```
-sonar.projectKey=companyName:projectKeyDbg      # Don't re-use projectKey of previous properties file
-sonar.projectName=Project name
-sonar.projectVersion=1                          # Or use your Continuous Integration build number
-sonar.projectDescription=...
-sonar.sources=dump,srcDbg                       # Comma-separated list of directories
-sonar.exclusions=srcDbg/sample/excl/**          # Comma-separated list of patterns to be excluded
-sonar.sourceEncoding=utf-8
-sonar.oe.binaries=buildDbg                      # Directory where r-code can be found, just use an empty directory
-sonar.oe.propath=srcDbg                         # Comma-separated list of PL or directories
-sonar.oe.databases=dump/sp2k.df                 # Comma-separated list of full DF files
-sonar.oe.aliases=sp2k,db1,db2                   # Semi colon separated list of entries, each entry is a comma-separated list of aliases (first entry is the db name)
-sonar.oe.skipProparse=true                      # No analysis on debug listing
-sonar.cpd.exclusions=dump/**,srcDbg/**          # Copy-paste detector has to be disabled when analysing debug listing files
-sonar.genericcoverage.reportPaths=profiler/profiler.xml  # File produced by the GenericCoverage task
+sonar.oe.coverage.profiler.dirs=profiler        # Comma-separated list of directories where *.out files will be parsed for code coverage
 ```
 
 Analysis can then be triggered either with command-line SonarQube scanner or with SonarQube scanner Ant task. Please note that the Maven plugin can't be used with OpenEdge projects.
