@@ -25,7 +25,7 @@ The OpenEdge plugins only work if you build your applications using Ant and PCT,
 ### First step - Build
  
 ```xml
-<PCTCompile destdir="build" listing="true" xmlXref="true" keepXref="true" relativePaths="true">
+<PCTCompile destdir="target/build" listing="true" xmlXref="true" keepXref="true" relativePaths="true">
   <fileset dir="src/openedge" includes="**/*.p,**/*.w,**/*.cls" />
   <propath location="src/openedge" />
   <DBConnection dbName="xxx" dbDir="db" singleUser="true" />
@@ -37,8 +37,9 @@ You can use any framework to execute unit tests, but getting code coverage requi
 ```xml
 <!-- A simple example using PCTRun, but you can use ABLUnit, ProUnit or OEUnit -->
 <PCTRun procedure="unit-tests/test-suite.p">
-  <propath location="build" />
-  <Profiler enabled="true" outputDir="profiler" coverage="true" />
+  <propath location="target/build" />
+  <!-- Use dedicated directory for profiler output -->
+  <Profiler enabled="true" outputDir="target/profiler" coverage="true" />
   <DBConnection dbName="xxx" dbDir="db" singleUser="true" />
 </PCTRun>
 ```
@@ -56,7 +57,7 @@ sonar.projectDescription=...
 sonar.sources=dump,src/openedge                 # Comma-separated list of directories - Dump contains .df files, and src/openedge contains source code
 sonar.exclusions=src/procedures/sample/excl/**  # Comma-separated list of patterns to be excluded
 sonar.sourceEncoding=iso8859-1
-sonar.oe.binaries=build                         # Directory where r-code can be found
+sonar.oe.binaries=target/build                  # Directory where r-code can be found
 sonar.oe.propath=src/openedge                   # Comma-separated list of PL or directories
 sonar.oe.dlc=/path/to/dlc                       # DLC installation path (see next property)
 sonar.oe.propath.dlc=true                       # Append $DLC/gui, $DLC/tty and $DLC/src to the propath
@@ -66,7 +67,7 @@ sonar.cpd.exclusions=dump/**                    # No Copy-Paste Detection on DF 
 sonar.oe.cpd.debug=false                        # Set to true to generate token listing in .tokens subdirectory
 sonar.oe.proparse.debug=false                   # Set to true to generate AST for each file in .proparse subdirectory
 # sonar.oe.file.suffixes=p,w,t                  # Default extensions are .p, .w, .i and .cls. Use this option if you have additional extensions to analyze
-sonar.oe.coverage.profiler.dirs=profiler        # Comma-separated list of directories where *.out files will be parsed for code coverage
+sonar.oe.coverage.profiler.dirs=target/profiler # Comma-separated list of directories where *.out files will be parsed for code coverage
 ```
 
 Analysis can then be triggered either with command-line SonarQube scanner or with SonarQube scanner Ant task. Please note that the Maven plugin can't be used with OpenEdge projects.
