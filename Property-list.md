@@ -1,11 +1,17 @@
-# Work in progress - Do not use
+# Analysis parameters
 
 The OpenEdge plugin for SonarQube can be configured through the following properties (on top of the [standard SonarQube properties](http://docs.sonarqube.org/display/SONAR/Analysis+Parameters)):
 
 ### General
 
+* `sonar.oe.propath`: comma-separated list of PL or directories
+* `sonar.oe.dlc`: OpenEdge installation directory
+* `sonar.oe.propath.dlc=true|false`: append $DLC/gui, $DLC/tty and $DLC/src to the propath
+* `sonar.oe.databases`: comma-separated list of full DF files
+* `sonar.oe.aliases`: semicolon-separated list of entries, each entry being a comma-separated list of aliases (first entry is the db name)
 * `sonar.oe.file.suffixes`: control file extensions analyzed by the SonarQube scanner (default value: `p,w,i,cls`)
-* `sonar.oe.binaries`
+* `sonar.oe.coverage.profiler.dirs`: comma-separated list of directories where profiler files are stored (usually the value of outputDir in [Profiler](https://github.com/Riverside-Software/pct/wiki/Profiler) node)
+* `sonar.oe.backslash.escape=true|false`: enable backslash as an escape character on Windows
 
 ### AST and rules
 
@@ -14,11 +20,11 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 
 ### Copy-paste detector
 
-* `sonar.oe.cpd.annotations`: comma-separated list of annotations telling the CPD engine to code blocks. Example : `@Progress.Lang.Generated,@Generated`
+* `sonar.oe.cpd.annotations`: comma-separated list of annotations telling the CPD engine to skip code blocks. Example : `Progress.Lang.Generated,InitializeComponent`
 * `sonar.oe.cpd.skip_methods`: comma-separated list of method names telling the CPD engine to entirely skip a method
 * `sonar.oe.cpd.skip_procedures`: comma-separated list of procedure and function names telling the CPD engine to entirely skip a procedure or function
-* `sonar.oe.cpd.debug`: generate a debug file for the copy-paste detector. Files are generated in `.cpd` directory
 
 ### XREF
 
-* `sonar.oe.xref.filter`
+* `sonar.oe.xref.filter`: turn on byte filtering on XREF files
+* `sonar.oe.xref.filter.bytes`: comma-separated list of bytes to be filtered out of XREF files, such as `1-5,9,11`, as OpenEdge can generate invalid XML files. A common example is ADM2 in which strings contains the 0x01 byte, which is directly copied in the XREF file. Default value is `1-4`.
