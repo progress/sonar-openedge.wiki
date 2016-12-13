@@ -2,7 +2,7 @@
 
 * A quick installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Get+Started+in+Two+Minutes).
 * The full installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Installing+the+Server).
-* Please note that the OpenEdge plugin is only compatible with LTS version 5.6.
+* Please note that the OpenEdge plugin is only supported on 5.6 LTS version. 
 
 When SonarQube 5.6 is up and running, you can download and install the OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest. Installation is done by dropping the JAR files in `$SONAR_HOME/extensions/downloads`. After having restarting SonarQube, you should see the plugins in the Update Center :
 [[img/updatecenter.png]]
@@ -31,6 +31,8 @@ The OpenEdge plugins only work if you build your applications using Ant and PCT,
   <DBConnection dbName="xxx" dbDir="db" singleUser="true" />
 </PCTCompile>
 ```
+
+Please note that standard XREF files are not analyzed, only XML XREF are.
 
 ### Second step - Unit tests
 You can use any framework to execute unit tests, but getting code coverage requires generating profiler output. This can achieved with the Profiler attribute in PCT :
@@ -71,3 +73,5 @@ sonar.oe.coverage.profiler.dirs=target/profiler # Comma-separated list of direct
 ```
 
 Analysis can then be triggered either with command-line SonarQube scanner or with SonarQube scanner Ant task. Please note that the Maven plugin can't be used with OpenEdge projects.
+
+The list of properties is described [here](PropertyList).
