@@ -76,4 +76,5 @@ sonar.oe.coverage.profiler.dirs=target/profiler # Comma-separated list of direct
 
 Analysis can then be triggered either with command-line SonarQube scanner or with SonarQube scanner Ant task. Please note that the Maven plugin can't be used with OpenEdge projects.
 
+Depending on the size of the project, you may have to increase -Xmx parameter. A usual setting for 10k files codebase is `-Xmx8192m`.
 The list of properties is described [here](PropertyList).
