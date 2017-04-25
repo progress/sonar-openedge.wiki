@@ -21,12 +21,14 @@ From Progress Developer Studio:
 * restart Progress Developer Studio
 
 [[img/sle-install.gif]]
+[:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-install.gif)
 
 ## Server configuration
 
 Open the 'SonarQube Servers' view, then configure your server connection
 
 [[img/sle-server.gif]]
+[:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-server.gif)
 
 ## Project configuration
 
@@ -35,6 +37,7 @@ Once attached, right-click on the project, and select 'Properties', then SonarLi
 You'll have to create at least `sonar.sources` and `sonar.oe.propath` properties. 
 
 [[img/sle-attach.gif]]
+[:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-attach.gif)
 
 ## Current status
 
