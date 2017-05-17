@@ -41,6 +41,7 @@ You'll have to create at least `sonar.sources` and `sonar.oe.propath` properties
 [[img/sle-attach.gif]]
 [:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-attach.gif)
 
+The properties list is available: [[Property-list]]
 ## In trouble?
 
 In case you don't see any issue reported in your source code, then you should enable 'Analysis log' and 'Verbose output' in the SonarLint Console (from Console view).
