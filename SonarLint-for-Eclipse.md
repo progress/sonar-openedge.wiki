@@ -5,13 +5,13 @@ OpenEdge code can't be checked in SonarLint for Eclipse without a SonarQube serv
 
 ## Download
 
-In order to check OpenEdge code, please download a modified version of SonarLint Eclipse [here](https://ci.rssw.eu/job/sonarlint-eclipse/job/OEWhiteList2).
+In order to check OpenEdge code, please download a modified version of SonarLint Eclipse [here](https://ci.rssw.eu/job/sonarlint-eclipse/job/OpenEdge).
 
 🚯 Please don't report issues to the public mailing lists of SonarLint, as this is not a supported configuration.
 
 ⚠️ Plugin can only be executed on PDS 11.6 and 11.7 ; however, as JDK8 is also a requirement, the JVM executable for 11.6 has to point to a JDK/JRE 8. PDS 11.7 uses JDK8 by default.
 
-Your SonarQube instance must run version 1.9.9 of the OpenEdge plugin, and version 1.0.12 of the rules.
+Your SonarQube instance must run version 2.0.0 of the OpenEdge plugin and of the rules plugin.
 
 ## Installation
 
