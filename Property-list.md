@@ -23,6 +23,9 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.cpd.skip_methods`: comma-separated list of method names telling the CPD engine to entirely skip a method
 * `sonar.oe.cpd.skip_procedures`: comma-separated list of procedure and function names telling the CPD engine to entirely skip a procedure or function
 
+The following methods are [standard SonarQube properties](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
+* `sonar.cpd.oe.minimumtokens` and `sonar.cpd.oe.minimumLines`: a piece of code is considered duplicated as soon as there are at least 100 duplicated tokens in a row (overide with `sonar.cpd.${language}.minimumTokens`) spread on at least 10 lines of code (override with `sonar.cpd.${language}.minimumLines`).
+
 ### XREF
 
 * `sonar.oe.xref.filter`: turn on byte filtering on XREF files
