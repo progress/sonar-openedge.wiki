@@ -28,5 +28,5 @@ The following methods are [standard SonarQube properties](https://docs.sonarqube
 
 ### XREF
 
-* `sonar.oe.xref.filter`: turn on byte filtering on XREF files
-* `sonar.oe.xref.filter.bytes`: comma-separated list of bytes to be filtered out of XREF files, such as `1-5,9,11`, as OpenEdge can generate invalid XML files. A common example is ADM2 in which strings contains the 0x01 byte, which is directly copied in the XREF file. Default value is `1-4`.
+* `sonar.oe.filter.invalidxref`: turn on byte filtering on XREF files
+* `sonar.oe.filter.invalidxref.bytes`: comma-separated list of bytes to be filtered out of XREF files, such as `1-5,9,11`, as OpenEdge can generate invalid XML files. A common example is ADM2 in which strings contains the 0x01 byte, which is directly copied in the XREF file. Default value is `1-4`.
