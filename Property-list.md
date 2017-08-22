@@ -3,6 +3,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 ### General
 
 * `sonar.oe.propath`: comma-separated list of PL or directories
+* `sonar.oe.binaries`: OpenEdge build directory (where rcode can be found)
 * `sonar.oe.dlc`: OpenEdge installation directory
 * `sonar.oe.propath.dlc=true|false`: append $DLC/gui, $DLC/tty and $DLC/src to the propath
 * `sonar.oe.databases`: comma-separated list of full DF files
