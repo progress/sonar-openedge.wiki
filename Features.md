@@ -1,4 +1,4 @@
-Standard SonarQube features are available [here](http://www.sonarsource.com/products/features/continuous-inspection). This section only describes the specific parts of the OpenEdge plugin.
+Standard SonarQube features are available [here](https://www.sonarqube.org/). This section only describes the specific parts of the OpenEdge plugin.
 
 #### Syntax highlight of DF file content:
 
