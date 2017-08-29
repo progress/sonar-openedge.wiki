@@ -1,28 +1,20 @@
-Standard SonarQube features are available [here](https://www.sonarqube.org/). This section only describes the specific parts of the OpenEdge plugin.
+Standard SonarQube features can be found [here](https://www.sonarqube.org/).
+This section only describes the specific parts of the OpenEdge plugin.
 
-#### Syntax highlight of DF file content:
+#### Syntax highlight of DF files and ABL code
 
-[[img/feature1.png]]
+[[img/feature1.png]] 
+[[img/feature5.png]]
 
-#### Metrics, such as number of tables, indexes, fields, sequences:
+#### Syntax tree from DF files, and lint rules
 
-[[img/feature2.png]]
-
-#### Generation of Abstract Syntax Tree from the DF file
-
-* Execution of rules on AST, such as:
-* Character fields defined with a default SQL width
-* Field naming based on regular expressions
-* Too many indexes on a table
 [[img/feature3.png]]
 
-#### Ability to add custom rules and report issues in SonarQube
+Such as tables defined with too many indexes (threshold being a custom parameter)
+
+#### DF lint rules customization
 
 [[img/feature4.png]]
-
-#### Syntax highlight of OpenEdge keywords:
-
-[[img/feature5.png]]
 
 #### Generic metrics, such as number of procedures, include files, GUI components, classes:
 
@@ -36,9 +28,13 @@ Standard SonarQube features are available [here](https://www.sonarqube.org/). Th
 
 [[img/feature8-1.png]] [[img/feature8-2.png]] [[img/feature8-3.png]]
 
-#### Code coverage, in order to keep track of what unit tests are really testing:
+#### Code coverage
 
 [[img/feature9-1.png]] [[img/feature9-2.png]]
+
+Keep track of every line of code, make sure that new code is tested!
+
+:new: Code coverage is also dispatched in include files
 
 #### Cross-reference (XREF) files parsing, and issues reporting:
 
@@ -52,6 +48,6 @@ Standard SonarQube features are available [here](https://www.sonarqube.org/). Th
 
 [[img/feature11.png]]
 
-#### Compilation warnings displayed as issues:
+#### Compilation warnings displayed as issues
 
 [[img/feature12.png]]
