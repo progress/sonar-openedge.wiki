@@ -3,8 +3,7 @@ This section only describes the specific parts of the OpenEdge plugin.
 
 #### Syntax highlight of DF files and ABL code
 
-[[img/feature1.png]] 
-[[img/feature5.png]]
+[[img/feature1.png]] [[img/feature5.png]]
 
 #### Syntax tree from DF files, and lint rules
 
