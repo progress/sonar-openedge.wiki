@@ -3,6 +3,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 ### General
 
 * `sonar.oe.propath`: comma-separated list of PL or directories
+* `sonar.oe.binaries`: OpenEdge build directory (where rcode can be found)
 * `sonar.oe.dlc`: OpenEdge installation directory
 * `sonar.oe.propath.dlc=true|false`: append $DLC/gui, $DLC/tty and $DLC/src to the propath
 * `sonar.oe.databases`: comma-separated list of full DF files
@@ -23,7 +24,10 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.cpd.skip_methods`: comma-separated list of method names telling the CPD engine to entirely skip a method
 * `sonar.oe.cpd.skip_procedures`: comma-separated list of procedure and function names telling the CPD engine to entirely skip a procedure or function
 
+The following methods are [standard SonarQube properties](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
+* `sonar.cpd.oe.minimumtokens` and `sonar.cpd.oe.minimumLines`: a piece of code is considered duplicated as soon as there are at least 100 duplicated tokens in a row (overide with `sonar.cpd.${language}.minimumTokens`) spread on at least 10 lines of code (override with `sonar.cpd.${language}.minimumLines`).
+
 ### XREF
 
-* `sonar.oe.xref.filter`: turn on byte filtering on XREF files
-* `sonar.oe.xref.filter.bytes`: comma-separated list of bytes to be filtered out of XREF files, such as `1-5,9,11`, as OpenEdge can generate invalid XML files. A common example is ADM2 in which strings contains the 0x01 byte, which is directly copied in the XREF file. Default value is `1-4`.
+* `sonar.oe.filter.invalidxref`: turn on byte filtering on XREF files
+* `sonar.oe.filter.invalidxref.bytes`: comma-separated list of bytes to be filtered out of XREF files, such as `1-5,9,11`, as OpenEdge can generate invalid XML files. A common example is ADM2 in which strings contains the 0x01 byte, which is directly copied in the XREF file. Default value is `1-4`.
