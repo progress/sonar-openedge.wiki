@@ -49,9 +49,11 @@ You can use any framework to execute unit tests, but getting code coverage requi
 ```
 This example will generate a profiler file (including coverage information) for each session in the `profiler` directory.
 
-## Local analysis with SonarQube Scanner
+## Analysis with SonarQube Scanner
 
-Write a .properties file in order to describe the project to SonarQube:
+Download and unzip [SonarQube scanner](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner), then make sure that you have the `bin` directory in your PATH.
+
+Write a `.properties` file in order to describe the project to SonarQube:
 
 ```
 sonar.projectKey=companyName:projectKey         # Unique key for SQ
@@ -76,6 +78,10 @@ sonar.oe.coverage.profiler.dirs=target/profiler # Comma-separated list of direct
 
 The list of properties is described [here](PropertyList).
 
-Analysis can then be triggered either with command-line SonarQube scanner or with SonarQube scanner Ant task. Please note that the Maven plugin can't be used with OpenEdge projects.
+Analysis can then be triggered from your shell:
+```
+cd </path/to/project>
+sonar-scanner
+```
 
-Depending on the size of the project, you may have to increase -Xmx parameter. A usual setting for 10k files codebase is `-Xmx8192m`.
+Depending on the size of the project, you may have to increase -Xmx parameter. A usual setting for 10k files codebase is `-Xmx2048m`.
