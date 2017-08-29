@@ -25,7 +25,7 @@ Such as tables defined with too many indexes (threshold being a custom parameter
 
 #### Code duplication detection, taking into account formatting differences, keyword abbreviations, comments and so on:
 
-[[img/feature8-1.png]] [[img/feature8-2.png]] [[img/feature8-3.png]]
+[[img/feature8-1.png]] [[img/feature8-2.png]]
 
 #### Code coverage
 
