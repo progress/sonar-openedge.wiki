@@ -76,7 +76,7 @@ sonar.oe.proparse.debug=false                   # Set to true to generate AST fo
 sonar.oe.coverage.profiler.dirs=target/profiler # Comma-separated list of directories where *.out files will be parsed for code coverage
 ```
 
-The list of properties is described [here](PropertyList).
+The list of properties is described [here](Property-list).
 
 Analysis can then be triggered from your shell:
 ```
