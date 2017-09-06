@@ -55,7 +55,7 @@ Download and unzip [SonarQube scanner](https://docs.sonarqube.org/display/SCAN/A
 
 Create a `sonar-project.properties` file in order to describe the project to SonarQube:
 
-```
+```properties
 # Unique key
 sonar.projectKey=companyName:projectKey
 # Display name in SonarQube
