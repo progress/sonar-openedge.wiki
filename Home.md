@@ -1,6 +1,6 @@
 ## OpenEdge plugin for SonarQube
 
-[[img/home.png]]
+[[img/main-page-01.png]]
 
 The OpenEdge plugin for SonarQube enables analysis of OpenEdge procedural and object-oriented code, and reports:
 * Metrics (lines of code, comment density, complexity, shared objects, ...)
