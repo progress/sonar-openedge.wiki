@@ -35,7 +35,7 @@
 | findstate | | :white_check_mark: |
 | findstate-tt | | :white_check_mark: |
 | fnusage | | :grey_question: |
-| fortranoper | | :x: |
+| fortranoper | | :white_check_mark: |
 | forwardparams | | :white_check_mark: |
 | groupassign | | :white_check_mark: |
 | i18nlength | I18NLength | :white_check_mark: |
