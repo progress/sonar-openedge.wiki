@@ -49,3 +49,9 @@ In case you don't see any issue reported in your source code, then you should en
 [[img/sl-console1.png]]
 
 [[img/sl-console2.png]]
+
+## Annotations
+
+SonarLint annotations can be configured in the Eclipse preferences, section General > Editors > Text editors > Annotations
+
+[[img/annotations.png]]
