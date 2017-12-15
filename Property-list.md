@@ -9,6 +9,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.databases`: comma-separated list of full DF files
 * `sonar.oe.aliases`: semicolon-separated list of entries, each entry being a comma-separated list of aliases (first entry is the db name)
 * `sonar.oe.file.suffixes`: control file extensions analyzed by the SonarQube scanner (default value: `p,w,i,cls`)
+* `sonar.oe.include.suffixes`: control include file extensions, with no rule execution (default value: `i`)
 * `sonar.oe.coverage.profiler.dirs`: comma-separated list of directories where profiler files are stored (usually the value of outputDir in [Profiler](https://github.com/Riverside-Software/pct/wiki/Profiler) node)
 * `sonar.oe.backslash.escape=true|false`: enable backslash as an escape character on Windows
 * `sonar.oe.analytics=true|false`: set to false to disable analytics (ping to http://analytics.rssw.eu)
