@@ -14,6 +14,14 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.backslash.escape=true|false`: enable backslash as an escape character on Windows
 * `sonar.oe.analytics=true|false`: set to false to disable analytics (ping to http://analytics.rssw.eu)
 
+### Preprocessor
+
+* `sonar.oe.preprocessor.opsys`: can be set to `UNIX` or `WINDOWS`. Default value depends on your OS.
+* `sonar.oe.preprocessor.window-system`: can be set to any value. Default value is `MS-WIN95` on Windows, `TTY` on UNIX.
+* `sonar.oe.preprocessor.proversion`: can be set to any value. Default value is `11.7`.
+* `sonar.oe.preprocessor.batch-mode`: can be set to true or false. Default value is `true`.
+* `sonar.oe.preprocessor.process-architecture`: can be set to any value. Default value is `64`.
+
 ### AST and rules
 
 * `sonar.oe.proparse.debug`: generate HTML description of abstract syntax tree of each OpenEdge procedure. Files are generated in `.proparse` directory
