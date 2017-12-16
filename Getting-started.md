@@ -4,7 +4,7 @@
 * The full installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Installing+the+Server).
 * Please note that starting from 2.0.0, the OpenEdge plugin is only supported on 6.x version (6.7 recommended)
 
-When SonarQube 6.7 is up and running, you can download and install the OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest. Installation is done by dropping the JAR files in `$SONAR_HOME/extensions/downloads`.
+When SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest. Installation is done by dropping the JAR files in `$SONAR_HOME/extensions/downloads`.
 
 After having restarting SonarQube, you should see the plugins in the Update Center:
 [[img/updatecenter.png]]
