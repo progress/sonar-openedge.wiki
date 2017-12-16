@@ -10,11 +10,11 @@ When SonarQube 6.6 is up and running, you can download and install the OpenEdge 
 After having restarting SonarQube, you should see the plugins in the Update Center:
 [[img/updatecenter.png]]
 
-## Getting an evaluation licence for the commercial rules
+## Getting an evaluation license for the commercial rules
 
 A server ID is mandatory to execute the commercial rules, so follow the [instructions](http://docs.sonarqube.org/display/SONAR/Server+ID) to generate a server ID. If you don't plan to execute commercial rules, you can safely skip this step.
 
-In order to get an evaluation licence, please send an email to contact@riverside-software.fr with:
+In order to get an evaluation license, please send an email to contact@riverside-software.fr with:
 * Your name and contact details
 * Your company name
 * The server ID
