@@ -28,7 +28,7 @@
 | defaultframe | | :grey_question: |
 | defaultname | DefaultWidgetname | :white_check_mark: |
 | do1 | | :x: |
-| dotcomment | | :white_check_mark: |
+| dotcomment | DotComment | :white_check_mark: |
 | emptyblock | EmptyBlock | :white_check_mark: |
 | endtype | EndType | :white_check_mark: |
 | errortext | ReturnError | :white_check_mark: |
