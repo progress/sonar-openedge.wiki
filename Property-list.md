@@ -44,5 +44,5 @@ The following methods are [standard SonarQube properties](https://docs.sonarqube
 ### Only during ANTLR4 migration
 
 Those properties will be removed once ANTLR4 migration is completed.
-* `sonar.oe.antlr4: execute ANTLR4 parser after having executing the rules, and report parser errors and timings. Generate debug file for each ParseUnit in `.proparse/antlr2` and `.proparse/antlr4` in order to compare parse trees.
+* `sonar.oe.antlr4`: execute ANTLR4 parser after having executing the rules, and report parser errors and timings. Generate debug file for each ParseUnit in `.proparse/antlr2` and `.proparse/antlr4` in order to compare parse trees.
 * `sonar.oe.antlr4.profiler`: generate log output at the end of the analysis with the longest and max lookahead rules. Generate debug file for each ParseUnit in `.proparse/antlr4-timings`.
