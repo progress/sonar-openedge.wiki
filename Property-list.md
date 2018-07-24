@@ -40,3 +40,9 @@ The following methods are [standard SonarQube properties](https://docs.sonarqube
 
 * `sonar.oe.filter.invalidxref`: turn on byte filtering on XREF files
 * `sonar.oe.filter.invalidxref.bytes`: comma-separated list of bytes to be filtered out of XREF files, such as `1-5,9,11`, as OpenEdge can generate invalid XML files. A common example is ADM2 in which strings contains the 0x01 byte, which is directly copied in the XREF file. Default value is `1-4`.
+
+### Only during ANTLR4 migration
+
+Those properties will be removed once ANTLR4 migration is completed.
+* `sonar.oe.antlr4: execute ANTLR4 parser after having executing the rules, and report parser errors and timings. Generate debug file for each ParseUnit in `.proparse/antlr2` and `.proparse/antlr4` in order to compare parse trees.
+* `sonar.oe.antlr4.profiler`: generate log output at the end of the analysis with the longest and max lookahead rules. Generate debug file for each ParseUnit in `.proparse/antlr4-timings`.
