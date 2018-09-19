@@ -13,6 +13,8 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.coverage.profiler.dirs`: comma-separated list of directories where profiler files are stored (usually the value of outputDir in [Profiler](https://github.com/Riverside-Software/pct/wiki/Profiler) node)
 * `sonar.oe.backslash.escape=true|false`: enable backslash as an escape character on Windows
 * `sonar.oe.analytics=true|false`: set to false to disable analytics (ping to http://analytics.rssw.eu)
+* `sonar.oe.proparse.error.stacktrace`: set to false to disable full stack trace in case of parser error
+
 
 ### Preprocessor
 
