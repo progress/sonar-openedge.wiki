@@ -14,7 +14,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.backslash.escape=true|false`: enable backslash as an escape character on Windows
 * `sonar.oe.analytics=true|false`: set to false to disable analytics (ping to http://analytics.rssw.eu)
 * `sonar.oe.proparse.error.stacktrace`: set to false to disable full stack trace in case of parser error
-
+* `sonar.oe.xcode.skip`: set to false to stop the parser when it reaches an xcode'd file. Default behavior converts xcode'd file to a single space character.
 
 ### Preprocessor
 
