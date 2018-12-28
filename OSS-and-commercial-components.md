@@ -5,7 +5,12 @@ The OpenEdge plugin for SonarQube is available at no cost under the LGPL v3 lice
 
 | | Open-source edition | Commercial edition |
 | -------- | :--------: | :--------: |
-| Source code highlight | :white_check_mark: |  |
+| ABL source code highlight | :white_check_mark: |  |
+| ABL code parser, syntax tree generation, rules engine | :white_check_mark: |  |
+| DF code parser, syntax tree generation, rules engine | :white_check_mark: |  |
+| Full access to all OOABL information | :white_check_mark: |  |
+| Metrics of ABL code (lines of code, comments, ...) | :white_check_mark: |  |
+| Metrics of database schema (tables, indexes, ...) | :white_check_mark: |  |
 | Copy-paste detection | :white_check_mark: |  |
 | Compiler warnings reported as code smells | :white_check_mark: |  |
 | Large transaction scope reported as code smell | :white_check_mark: |  |
