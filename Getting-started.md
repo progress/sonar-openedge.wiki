@@ -4,7 +4,7 @@
 * The full installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Installing+the+Server).
 * The OpenEdge plugin is supported on 6.x version (minimum 6.6, 6.7 highly recommended) **and** 7.x (7.5 being the current version) 
 
-When SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest. Installation is done by dropping the JAR files in `$SONAR_HOME/extensions/downloads`.
+When SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest. Installation is done by dropping the JAR files in `$SONAR_HOME/extensions/downloads`. The commercial set of rules (riverside-rules package) requires an evaluation license. Don't install this package if you only want to test the open-source part.
 
 After having restarting SonarQube, you should see the plugins in the Update Center:
 [[img/updatecenter.png]]
