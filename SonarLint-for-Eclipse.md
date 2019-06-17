@@ -42,6 +42,20 @@ You'll have to create at least `sonar.sources` and `sonar.oe.propath` properties
 [:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-attach.gif)
 
 The properties list is available: [[Property-list]]
+
+## FAQ and tips
+
+### Source code can't be parsed because of missing <table>
+
+* First verify that all databases have a unique identifier. This can be found by executing `FIND FIRST _db.
+MESSAGE _db-guid.` while connected to each database. Any duplicate 
+* Then if databases are connected in TCP/IP, the schema may not be available immediately from Developer Studio. You can use `OpenEdge -> Refresh cache` in Developer Studio to refresh the schema.
+* You can also delete the `.schema` files in `<project_root>/.sonarlint` to force a refresh during the next analysis
+
+### Unable to analyze XML XREF due to org.xml.sax.SAXParseException
+
+If workspace option `Build automatically` (from `Project` menu) is unset, and `Compile on save if required` (from `Preferences -> Progress OpenEdge -> Edito -> Build`) is set, then SonarLint and the compiler are triggered at the same time, and then XML files can't be parsed correctly as they may not be fully generated. In this case, disable `Run SonarLint automatically` from SonarLint, and trigger analysis manually.
+
 ## In trouble?
 
 In case you don't see any issue reported in your source code, then you should enable 'Analysis log' and 'Verbose output' in the SonarLint Console (from Console view).
