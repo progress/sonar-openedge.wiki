@@ -5,7 +5,7 @@ OpenEdge code can't be checked in SonarLint for Eclipse without a SonarQube serv
 
 ## Download
 
-In order to use SonarLint on OpenEdge code, please download a modified version from the [releases page](https://github.com/Riverside-Software/sonar-openedge/releases/tag/V2.2.6).
+In order to use SonarLint on OpenEdge code, please download [version 3.6.1012](https://github.com/Riverside-Software/sonar-openedge/releases/download/SLE/org.sonarlint.eclipse.site-3.6.1012.zip).
 
 🚯 Please don't report issues to the public mailing lists of SonarLint, as this is not a supported configuration.
 
