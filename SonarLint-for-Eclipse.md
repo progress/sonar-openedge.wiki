@@ -54,7 +54,7 @@ MESSAGE _db-guid.` while connected to each database. Any duplicate
 
 ### Unable to analyze XML XREF due to org.xml.sax.SAXParseException
 
-If workspace option `Build automatically` (from `Project` menu) is unset, and `Compile on save if required` (from `Preferences -> Progress OpenEdge -> Edito -> Build`) is set, then SonarLint and the compiler are triggered at the same time, and then XML files can't be parsed correctly as they may not be fully generated. In this case, disable `Run SonarLint automatically` from SonarLint, and trigger analysis manually.
+If workspace option `Build automatically` (from `Project` menu) is unset, and `Compile on save if required` (from `Preferences -> Progress OpenEdge -> Editor -> Build`) is set, then SonarLint and the compiler are triggered at the same time, and then XML files can't be parsed correctly as they may not be fully generated. In this case, disable `Run SonarLint automatically` from SonarLint, and trigger analysis manually.
 
 ## In trouble?
 
