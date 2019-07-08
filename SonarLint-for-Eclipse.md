@@ -45,7 +45,7 @@ The properties list is available: [[Property-list]]
 
 ## FAQ and tips
 
-### Source code can't be parsed because of missing <table>
+### Source code can't be parsed because of missing &lt;table&gt;
 
 * First verify that all databases have a unique identifier. This can be found by executing `FIND FIRST _db.
 MESSAGE _db-guid.` while connected to each database. Any duplicate 
