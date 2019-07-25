@@ -48,7 +48,7 @@ The properties list is available: [[Property-list]]
 ### Source code can't be parsed because of missing &lt;table&gt;
 
 * First verify that all databases have a unique identifier. This can be found by executing `FIND FIRST _db.
-MESSAGE _db-guid.` while connected to each database. Any duplicate 
+MESSAGE _db-guid.` while connected to each database. Any duplicate in the list of GUID will probably lead to inconsistent database schema in SonarLint.
 * Then if databases are connected in TCP/IP, the schema may not be available immediately from Developer Studio. You can use `OpenEdge -> Refresh cache` in Developer Studio to refresh the schema.
 * You can also delete the `.schema` files in `<project_root>/.sonarlint` to force a refresh during the next analysis
 
