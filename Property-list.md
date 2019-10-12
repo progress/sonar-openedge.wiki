@@ -29,6 +29,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 
 * `sonar.oe.proparse.debug`: generate HTML description of abstract syntax tree of each OpenEdge procedure. Files are generated in `.proparse` directory
 * `sonar.oe.skipProparse`: skip abstract syntax tree generation and rules execution on OpenEdge procedures and classes
+* `sonar.oe.proparse.recover`: set to true to allow token injection / deletion when parsing code
 
 ### Copy-paste detector
 
