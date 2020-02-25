@@ -36,7 +36,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.cpd.annotations`: comma-separated list of annotations telling the CPD engine to skip code blocks. Example : `Progress.Lang.Generated,InitializeComponent`
 * `sonar.oe.cpd.skip_methods`: comma-separated list of method names telling the CPD engine to entirely skip a method
 * `sonar.oe.cpd.skip_procedures`: comma-separated list of procedure and function names telling the CPD engine to entirely skip a procedure or function
-* `sonar.oe.simplecpd`: set to true to use a simpler CPD engine, which doesn't require access to the syntax tree. Only relevant when the majority of the codebase can't be compiled with standard propath and/or database connections. 
+* `sonar.oe.simplecpd`: set to true to use a simpler CPD engine, which doesn't require access to the syntax tree. Only relevant when the majority of the codebase can't be compiled with standard propath and/or database connections. Available since version 2.7.
 
 The following properties are [standard SonarQube properties](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
 * `sonar.cpd.oe.minimumtokens` and `sonar.cpd.oe.minimumLines`: a piece of code is considered duplicated as soon as there are at least 100 duplicated tokens in a row (override with `sonar.cpd.${language}.minimumTokens`) spread on at least 10 lines of code (override with `sonar.cpd.${language}.minimumLines`).
