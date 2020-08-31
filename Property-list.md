@@ -17,6 +17,28 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.proparse.error.stacktrace`: set to false to disable full stack trace in case of parser error
 * `sonar.oe.xcode.skip`: set to false to stop the parser when it reaches an xcode'd file. Default behavior converts xcode'd file to a single space character.
 
+### Modules (since 2.9.0)
+
+Some parts of your code can be analyzed with a different propath and different database connections. Implementation is very simple, and only meant for simple cases such as additional directory in propath or additional connection / alias for a limited set of files.
+
+Modules have to be defined with `sonar.oe.moduleX.pattern` where X have to start at 1. Once a module is defined, it is possible to use `sonar.oe.moduleX.databases`, `sonar.oe.moduleX.aliases` and `sonar.oe.moduleX.propath`. If a property is not defined, then the global value is being used. You can define as many modules as you want, just increase the module number by 1.
+
+During the analysis, file names are compared with the pattern of all modules (using the order in which they are defined). If file name matches pattern (first match wins), then it will be analyzed with those specific values (propath and db connections). If file name doesn't match any pattern, then it will be analyzed with the default parameters.
+
+_Example:_
+```properties
+sonar.sources=src
+sonar.oe.databases=src/schema/app.df
+sonar.oe.propath=src
+sonar.oe.module1.pattern=src/security/**
+sonar.oe.module1.databases=src/schema/sec.df
+sonar.oe.module2.pattern=src/acct/**
+sonar.oe.module2.propath=src/acct/inc,src/general
+```
+* All files in src/security will be analyzed with a DB connection to sec, and default propath
+* All files in src/acct will be analyzed with a different propath, and the default DB connection
+* Anything else will be analyzed with the default DB connection and `src` propath
+
 ### Preprocessor
 
 * `sonar.oe.preprocessor.opsys`: can be set to `UNIX` or `WINDOWS`. Default value depends on your OS.
