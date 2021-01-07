@@ -17,6 +17,22 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.proparse.error.stacktrace`: set to false to disable full stack trace in case of parser error
 * `sonar.oe.xcode.skip`: set to false to stop the parser when it reaches an xcode'd file. Default behavior converts xcode'd file to a single space character.
 
+* `sonar.oe.issues.annotations`: comma-separated of annotations which can be assigned to code blocks in order to prevent any issue from being reported. Default value is `@InitializeComponent`.
+
+```
+// Using sonar.oe.issues.annotations=@NoSonar
+procedure foobar:
+  def var xyz as int. // UnusedVariable will be reported, not inside annotated block
+  @NoSonar.
+  do:
+    def var abc as int. // UnusedVariable will not be reported, as it's inside annotated block
+    repeat:
+      def var def as int. // Also not reported, as parent block is annotated
+    end.
+  end.
+end procedure.
+```
+
 ### Modules (since 2.9.0)
 
 Some parts of your code can be analyzed with a different propath and different database connections. Implementation is very simple, and only meant for simple cases such as additional directory in propath or additional connection / alias for a limited set of files.
@@ -65,5 +81,6 @@ The following properties are [standard SonarQube properties](https://docs.sonarq
 
 ### XREF
 
-* `sonar.oe.filter.invalidxref`: turn on byte filtering on XREF files
-* `sonar.oe.filter.invalidxref.bytes`: comma-separated list of bytes to be filtered out of XREF files, such as `1-5,9,11`, as OpenEdge can generate invalid XML files. A common example is ADM2 in which strings contains the 0x01 byte, which is directly copied in the XREF file. Default value is `1-4`.
+*Removed in 2.11, filter is always active*
+* ~~`sonar.oe.filter.invalidxref`: turn on byte filtering on XREF files~~
+* ~~`sonar.oe.filter.invalidxref.bytes`: comma-separated list of bytes to be filtered out of XREF files, such as `1-5,9,11`, as OpenEdge can generate invalid XML files. A common example is ADM2 in which strings contains the 0x01 byte, which is directly copied in the XREF file. Default value is `1-4`.~~
