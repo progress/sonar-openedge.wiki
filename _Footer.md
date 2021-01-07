@@ -1,4 +1,4 @@
 <img src="/Riverside-Software/pct/wiki/images/riverside_petit.png">
 
-© Riverside Software 2013-2020
+© Riverside Software 2013-2021
 
