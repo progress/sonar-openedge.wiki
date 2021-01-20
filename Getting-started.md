@@ -86,6 +86,8 @@ sonar.oe.proparse.debug=false
 # sonar.oe.file.suffixes=p,w,t
 # Comma-separated list of directories where *.out files will be parsed for code coverage
 sonar.oe.coverage.profiler.dirs=target/profiler
+# Analytics data (number of OE files analyzed + timings) sent by default to Riverside Software. Set property to false to disable data collection
+sonar.oe.analytics=true
 ```
 
 The list of properties is described [here](Property-list).
