@@ -1,25 +1,25 @@
-## OpenEdge plugin for SonarQube
+# CABL - Code Analyzer for ABL
+
+CABL enables analysis of OpenEdge procedural and object-oriented code on the [SonarQube](http://www.sonarqube.org) platform, by reporting:
+ * Metrics (lines of code, comment density, complexity, shared objects, ...)
+ * Issues found in the source code and DF files, such as performance killers, usage of deprecated keywords, ...
+ * Code coverage from unit tests
+ * Code duplication
+ * Compiler warnings
+ * XREF information
 
 [[img/main-page-01.png]]
 
-The OpenEdge plugin for SonarQube enables analysis of OpenEdge procedural and object-oriented code, and reports:
-* Metrics (lines of code, comment density, complexity, shared objects, ...)
-* Issues found in the source code and DF files, such as performance killers, usage of deprecated keywords, ...
-* Code coverage from unit tests
-* Code duplication
+## Documentation
 
-### What is SonarQube ?
+Documentation is available [here](https://github.com/Riverside-Software/sonar-openedge/wiki)
 
-[SonarQube](http://www.sonarqube.org) is an open platform to manage code quality. As such, it covers the 7 axes of code quality:
-* Architecture and design
-* Code duplication
-* Unit tests
-* Code complexity
-* Potential bugs
-* Coding rules
-* Comments
+## How do I get started?
 
-### How do I get started ?
-It is first highly recommended to have a build process based on [PCT](https://github.com/Riverside-Software/pct), as some metrics and rules can only be executed with the build output of PCT. [PCT](https://github.com/Riverside-Software/pct) is open-source and free, but if you want to rely on our consulting services, please contact us at contact@riverside-software.fr !
+While having a build process based on [PCT](https://github.com/Riverside-Software/pct) is recommended (as some metrics and rules can only be executed with the build output of PCT), you can still try the OpenEdge plugin for SonarQube directly on your codebase, just follow the [instructions](https://github.com/Riverside-Software/sonar-openedge/wiki/Getting-started).
 
-Then follow the [[Getting started]] instructions !
+PCT is open-source and free, but if you want to rely on our consulting services, please contact us at contact@riverside-software.fr
+
+## Build status
+
+OpenEdge plugin - master branch: <br/>  [![Build Status](http://ci.rssw.eu/job/sonar-openedge/job/master/badge/icon)](http://ci.rssw.eu/job/sonar-openedge/job/master/)
