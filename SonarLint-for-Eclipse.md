@@ -14,7 +14,7 @@ In order to install (or upgrade) SonarLint with Progress Developer Studio, pleas
 From Progress Developer Studio:
 * choose 'Help' -> 'Install new software...'
 * click on 'Add...', then on the 'Archive...' button and select the ZIP file you just downloaded
-* check the two boxes 'SonarLint for Eclipse' and 'Optional Configuration Helpers'
+* check the two boxes 'SonarLint for Eclipse' and 'Required dependencies'
 * click on 'Next >' and follow the instructions
 * restart Progress Developer Studio
 
