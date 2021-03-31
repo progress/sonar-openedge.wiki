@@ -3,17 +3,13 @@ According to the [web page](http://www.sonarlint.org/eclipse/index.html):
 
 OpenEdge code can't be checked in SonarLint for Eclipse without a SonarQube server. Please refer to the [[Getting started]] page in order to setup a SonarQube server.
 
-## Download
+## Download and install
 
-In order to use SonarLint on OpenEdge code, please download [version 5.5.1507](https://github.com/Riverside-Software/sonar-openedge/releases/download/V2.11.1/org.sonarlint.eclipse.site-5.5.1507.zip).
+In order to install (or upgrade) SonarLint with Progress Developer Studio, please download [version 5.5.1509](https://github.com/Riverside-Software/sonar-openedge/releases/download/V2.12.1/org.sonarlint.eclipse.site-5.5.1509.zip).
 
 🚯 Please don't report issues to the public mailing lists of SonarLint, as this is not a supported configuration.
 
-⚠️ Plugin can only be executed on PDS 11.7 and 12.x.
-
-Your SonarQube instance must run version 2.6.0 (or greater) of the OpenEdge plugin and of the rules plugin.
-
-## Installation
+⚠️ Plugin can only be executed on PDS 11.7 and 12.x. Your SonarQube instance must run version 2.8.0 (or greater) of the OpenEdge plugin and of the rules plugin.
 
 From Progress Developer Studio:
 * choose 'Help' -> 'Install new software...'
