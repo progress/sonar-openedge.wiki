@@ -13,11 +13,11 @@ Add the `bin` directory in your PATH.
 
 ## Execution
 
-Please refer to the SonarLint webpage, but a few things you'd like to know:
-* It's not possible to read properties from a `.properties` on disk; so properties have to be passed on the command line using `-Dsonar.oe.propath=src,src2,src3 -Dsonar.oe.dlc=$DLC -Dsonar.oe...`
+Please refer to the SonarLint webpage, but a few things you need to know:
+* It's not possible to read properties from a `.properties` file on disk; so properties have to be passed on the command line using `-Dsonar.oe.propath=src,src2,src3 -Dsonar.oe.dlc=$DLC -Dsonar.oe...`
 * Use the `--src` parameter from your pre-commit hook to limit the scope of the analysis
 * You can't choose the rules that will be executed in non-connected mode, it's hardcoded in the product (and will stay this way forever)
 
 ## Future
 
-Work on the SonarLint for Eclipse will start mid-March, in order to make it work with Progress Developer Studio. Riverside Software doesn't commit to any release (if that's ever released, as the fact that PDS is using old versions of Eclipse, and that the product is closed-source, make this really challenging).
+Work on SonarLint for Eclipse will start mid-March, in order to make it work with Progress Developer Studio. Riverside Software doesn't commit to any release (if it's ever released), as the fact that PDS is using old versions of Eclipse, and that the product is closed-source, make this really challenging.
