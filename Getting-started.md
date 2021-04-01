@@ -4,7 +4,7 @@
 * The full installation guide is available [here](http://docs.sonarqube.org/display/SONAR/Installing+the+Server).
 * The OpenEdge plugin is supported on 6.7, 7.x (7.9.2 being the recommended version), and 8.x
 
-When SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest. Installation is done by dropping the JAR files in `$SONAR_HOME/extensions/downloads`. **The two commercial sets of rules (riverside-rules and cabl-security-rules package) require a license. Don't install those JAR files if you want to work only with the open-source part**.
+Once SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from https://github.com/Riverside-Software/sonar-openedge/releases/latest. Installation is done by dropping the JAR files into `$SONAR_HOME/extensions/downloads`. **The two commercial sets of rules (riverside-rules and cabl-security-rules package) require a license. Don't install those JAR files if you want to work only with the open-source part**.
 
 After having restarting SonarQube, you should see the plugins in the Update Center:
 [[img/updatecenter.png]]
@@ -31,10 +31,10 @@ The OpenEdge plugins only work if you build your applications using Ant and PCT,
 </PCTCompile>
 ```
 
-Please note that standard XREF files are not analyzed, only XML XREF are.
+Please note that standard XREF files are not analyzed, only XML XREF files are.
 
 ### Second step - Unit tests
-You can use any framework to execute unit tests, but getting code coverage requires generating profiler output. This can achieved with the Profiler attribute in PCT :
+You can use any framework to execute unit tests, but getting code coverage requires generating profiler output. This can be achieved with the Profiler attribute in PCT :
 ```xml
 <!-- A simple example using PCTRun, but you can use ABLUnit, ProUnit or OEUnit -->
 <PCTRun procedure="unit-tests/test-suite.p">
@@ -98,4 +98,4 @@ cd </path/to/project>
 sonar-scanner
 ```
 
-Depending on the size of the project, you may have to increase -Xmx parameter. A usual setting for 10k files codebase is `-Xmx2048m`.
+Depending on the size of the project, you may have to increase -Xmx parameter. A standard setting for 10k files in the codebase is `-Xmx2048m`.
