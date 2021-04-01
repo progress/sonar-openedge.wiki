@@ -1,7 +1,7 @@
 According to the [web page](http://www.sonarlint.org/eclipse/index.html):
 > SonarLint is an Eclipse plugin that provides on-the-fly feedback to developers on new bugs and quality issues injected into Java, JavaScript and PHP code.
 
-OpenEdge code can't be checked in SonarLint for Eclipse without a SonarQube server. Please refer to the [[Getting started]] page in order to setup a SonarQube server.
+OpenEdge code can't be checked in SonarLint for Eclipse without a SonarQube server. Please refer to the [[Getting started]] page in order to set up a SonarQube server.
 
 ## Download and install
 
@@ -44,7 +44,7 @@ The properties list is available: [[Property-list]]
 ### Source code can't be parsed because of missing &lt;table&gt;
 
 * First verify that all databases have a unique identifier. This can be found by executing `FIND FIRST _db.
-MESSAGE _db-guid.` while connected to each database. Any duplicate in the list of GUID will probably lead to inconsistent database schema in SonarLint.
+MESSAGE _db-guid.` while connected to each database. Any duplicates in the list of GUIDs will probably lead to an inconsistent database schema in SonarLint.
 * Then if databases are connected in TCP/IP, the schema may not be available immediately from Developer Studio. You can use `OpenEdge -> Refresh cache` in Developer Studio to refresh the schema.
 * You can also delete the `.schema` files in `<project_root>/.sonarlint` to force a refresh during the next analysis
 
