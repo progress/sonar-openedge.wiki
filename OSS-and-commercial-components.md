@@ -5,7 +5,7 @@ The OpenEdge plugin for SonarQube is available at no cost under the LGPL v3 lice
 
 | | Open-source edition | Commercial edition |
 | -------- | :--------: | :--------: |
-| ABL source code highlight | :white_check_mark: |  |
+| ABL source code highlighting | :white_check_mark: |  |
 | ABL code parser, syntax tree generation, rules engine | :white_check_mark: |  |
 | DF code parser, syntax tree generation, rules engine | :white_check_mark: |  |
 | Full access to all OOABL information | :white_check_mark: |  |
