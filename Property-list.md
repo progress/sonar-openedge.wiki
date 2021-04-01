@@ -17,7 +17,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.proparse.error.stacktrace`: set to false to disable full stack trace in case of parser error
 * `sonar.oe.xcode.skip`: set to false to stop the parser when it reaches an xcode'd file. Default behavior converts xcode'd file to a single space character.
 
-* `sonar.oe.issues.annotations`: comma-separated of annotations which can be assigned to code blocks in order to prevent any issue from being reported. Default value is `@InitializeComponent`.
+* `sonar.oe.issues.annotations`: comma-separated list of annotations which can be assigned to code blocks in order to prevent any issue from being reported. Default value is `@InitializeComponent`.
 
 ```
 // Using sonar.oe.issues.annotations=@NoSonar
@@ -35,11 +35,11 @@ end procedure.
 
 ### Modules (since 2.9.0)
 
-Some parts of your code can be analyzed with a different propath and different database connections. Implementation is very simple, and only meant for simple cases such as additional directory in propath or additional connection / alias for a limited set of files.
+Some parts of your code can be analyzed with a different propath and different database connections. Implementation is very simple, and only meant for simple cases such as additional directories in the propath or additional connections / aliases for a limited set of files.
 
 Modules have to be defined with `sonar.oe.moduleX.pattern` where X have to start at 1. Once a module is defined, it is possible to use `sonar.oe.moduleX.databases`, `sonar.oe.moduleX.aliases` and `sonar.oe.moduleX.propath`. If a property is not defined, then the global value is being used. You can define as many modules as you want, just increase the module number by 1.
 
-During the analysis, file names are compared with the pattern of all modules (using the order in which they are defined). If file name matches pattern (first match wins), then it will be analyzed with those specific values (propath and db connections). If file name doesn't match any pattern, then it will be analyzed with the default parameters.
+During the analysis, file names are compared with the pattern of all modules (using the order in which they are defined). If the file name matches a pattern (first match wins), then it will be analyzed with those specific values (propath and db connections). If the file name doesn't match any pattern, then it will be analyzed with the default parameters.
 
 _Example:_
 ```properties
@@ -74,10 +74,10 @@ sonar.oe.module2.propath=src/acct/inc,src/general
 * `sonar.oe.cpd.annotations`: comma-separated list of annotations telling the CPD engine to skip code blocks. Example : `Progress.Lang.Generated,InitializeComponent`
 * `sonar.oe.cpd.skip_methods`: comma-separated list of method names telling the CPD engine to entirely skip a method
 * `sonar.oe.cpd.skip_procedures`: comma-separated list of procedure and function names telling the CPD engine to entirely skip a procedure or function
-* `sonar.oe.simplecpd`: set to true to use a simpler CPD engine, which doesn't require access to the syntax tree. Only relevant when the majority of the codebase can't be compiled with standard propath and/or database connections. Requires property `sonar.oe.skipProparse` to be set to `true`. Available since version 2.7.
+* `sonar.oe.simplecpd`: set to true to use a simpler CPD engine, which doesn't require access to the syntax tree. Only relevant when the majority of the codebase can't be compiled with the standard propath and/or database connections. Requires property `sonar.oe.skipProparse` to be set to `true`. Available since version 2.7.
 
 The following properties are [standard SonarQube properties](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
-* `sonar.cpd.oe.minimumtokens` and `sonar.cpd.oe.minimumLines`: a piece of code is considered duplicated as soon as there are at least 100 duplicated tokens in a row (override with `sonar.cpd.${language}.minimumTokens`) spread on at least 10 lines of code (override with `sonar.cpd.${language}.minimumLines`).
+* `sonar.cpd.oe.minimumtokens` and `sonar.cpd.oe.minimumLines`: a piece of code is considered duplicated as soon as there are at least 100 duplicated tokens in a row (override with `sonar.cpd.${language}.minimumTokens`) spread over at least 10 lines of code (override with `sonar.cpd.${language}.minimumLines`).
 
 ### XREF
 
