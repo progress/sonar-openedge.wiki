@@ -8,7 +8,8 @@ Once SonarQube is up and running, you can download and install the OpenEdge plug
 
 Starting from SonarQube 8.9, a warning message is displayed when installing external plugins:
 ```
-Plugins are not provided by SonarSource and are therefore installed at your own risk. SonarSource disclaims all liability for installing and using such plugins.
+Plugins are not provided by SonarSource and are therefore installed at your own risk.
+SonarSource disclaims all liability for installing and using such plugins.
 ```
 As CABL is not maintained by SonarSource, you have to acknowledge the risk.
 
