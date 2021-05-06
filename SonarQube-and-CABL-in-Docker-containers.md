@@ -2,7 +2,7 @@ SonarQube is available on [Docker Hub](https://hub.docker.com/_/sonarqube), maki
 
 ### Example 1
 
-```
+```yaml
 version: '3'
 volumes:
   sonarqube-data:
@@ -32,7 +32,7 @@ services:
 
 ### Example 2
 
-```
+```yaml
 version: '3'
 volumes:
   postgres-db:
