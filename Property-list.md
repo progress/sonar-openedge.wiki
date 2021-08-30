@@ -55,13 +55,14 @@ sonar.oe.module2.propath=src/acct/inc,src/general
 * All files in src/acct will be analyzed with a different propath, and the default DB connection
 * Anything else will be analyzed with the default DB connection and `src` propath
 
-### Preprocessor
+### Preprocessor / Proparse
 
 * `sonar.oe.preprocessor.opsys`: can be set to `UNIX` or `WINDOWS`. Default value depends on your OS.
 * `sonar.oe.preprocessor.window-system`: can be set to any value. Default value is `MS-WIN95` on Windows, `TTY` on UNIX.
 * `sonar.oe.preprocessor.proversion`: can be set to any value. Default value is `11.7`.
 * `sonar.oe.preprocessor.batch-mode`: can be set to true or false. Default value is `true`.
 * `sonar.oe.preprocessor.process-architecture`: can be set to any value. Default value is `64`.
+* `sonar.oe.proparse.tokenStartChars`: comma-separated list of chars that can start function or procedure names. No default value.
 
 ### AST and rules
 
