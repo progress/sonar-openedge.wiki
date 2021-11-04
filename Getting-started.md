@@ -55,7 +55,7 @@ This example will generate a profiler file (including coverage information) for 
 
 ## Analysis with SonarQube Scanner
 
-Download and unzip [SonarQube scanner](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner), then make sure that you have the `bin` directory in your PATH.
+Download and unzip [SonarQube scanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/), then make sure that you have the `bin` directory in your PATH.
 
 Create a `sonar-project.properties` file in order to describe the project to SonarQube:
 
