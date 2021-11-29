@@ -5,11 +5,11 @@ OpenEdge code can't be checked in SonarLint for Eclipse without a SonarQube serv
 
 ## Download and install
 
-In order to install (or upgrade) SonarLint with Progress Developer Studio, please download [version 5.8.1836](https://github.com/Riverside-Software/sonar-openedge/releases/download/V2.13.1/org.sonarlint.eclipse.site-5.8.1836.zip).
+In order to install (or upgrade) SonarLint with Progress Developer Studio, please download [version 6.2.2204](https://github.com/Riverside-Software/sonar-openedge/releases/download/V2.14.5/org.sonarlint.eclipse.site-6.2.2204.zip).
 
 🚯 Please don't report issues to the public mailing lists of SonarLint, as this is not a supported configuration.
 
-⚠️ Plugin can only be executed on PDS 11.7 and 12.x. Your SonarQube instance must run version 2.8.0 (or greater) of the OpenEdge plugin and of the rules plugin.
+⚠️ Plugin can only be executed on PDS 11.7 and 12.x. Your SonarQube instance must run version 2.8.0 (or greater) of the OpenEdge plugin and of the rules plugin. 
 
 From Progress Developer Studio:
 * choose 'Help' -> 'Install new software...'
@@ -65,3 +65,10 @@ In case you don't see any issue reported in your source code, then you should en
 SonarLint annotations can be configured in the Eclipse preferences, section General > Editors > Text editors > Annotations
 
 [[img/annotations.png]]
+
+## SonarLint on PDSOE 11.7 and connected to SonarQube 9.x
+
+As PDSOE 11.7 is based on Eclipse 4.5 (released in 2015), there is a small incompatibility between SonarLint and Eclipse secure storage. If you have an error message when trying to connect to the remote SonarQube server, then you should delete the existing secure storage:
+ * Open Eclipse preferences
+ * Section General > Security > Secure Storage, then Contents tab
+ * Select existing "Default Secure Storage" and click on Delete
