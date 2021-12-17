@@ -1,0 +1,8 @@
+style: is-light
+height: is-small
+items:
+  - title: GitHub
+    icon: fa-github
+    icon_brand: true
+    call_to_action_name: View project
+    call_to_action_link: https://github.com/Riverside-Software/sonar-openedge

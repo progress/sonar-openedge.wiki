@@ -1,0 +1,8 @@
+- name: Features
+  link: /Features/
+- name: Getting Started
+  link: /Getting-started/
+- name: Property List
+  link: /Property-list/
+- name: SonarLint for Eclipse
+  link: /SonarLint-for-Eclipse/
