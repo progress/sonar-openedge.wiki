@@ -22,7 +22,13 @@ Make sure that the `riverside-rules` package is installed, then connect to Sonar
 
 [[img/oerules-lic.png]]
 
-Then click on the `Acquire or renew licenses for this server` link, create a new account and follow the instructions.
+Then click on the `Acquire or renew licenses for this server` link, create a new account and follow the instructions. You can then click on the "View license key" button, copy the license to clipboard, and paste it in the SonarQube General Settings page.
+
+[[img/oerules-lic02.png]]
+
+[[img/oerules-lic03.png]]
+
+[[img/oerules-lic04.png]]
 
 ## Build process using Ant and PCT
 
