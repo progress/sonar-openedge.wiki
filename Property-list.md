@@ -77,8 +77,8 @@ sonar.oe.module2.propath=src/acct/inc,src/general
 * `sonar.oe.cpd.skip_procedures`: comma-separated list of procedure and function names telling the CPD engine to entirely skip a procedure or function
 * `sonar.oe.simplecpd`: set to true to use a simpler CPD engine, which doesn't require access to the syntax tree. Only relevant when the majority of the codebase can't be compiled with the standard propath and/or database connections. Requires property `sonar.oe.skipProparse` to be set to `true`. Available since version 2.7.
 
-The following properties are [standard SonarQube properties](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
-* `sonar.cpd.oe.minimumtokens` and `sonar.cpd.oe.minimumLines`: a piece of code is considered duplicated as soon as there are at least 100 duplicated tokens in a row (override with `sonar.cpd.${language}.minimumTokens`) spread over at least 10 lines of code (override with `sonar.cpd.${language}.minimumLines`).
+The following properties are [standard SonarQube properties](https://docs.sonarqube.org/latest/analysis/analysis-parameters/)
+* `sonar.cpd.oe.minimumtokens` and `sonar.cpd.oe.minimumLines`: a code section is considered duplicated as soon as there are at least 100 duplicated tokens in a row (override with `sonar.cpd.${language}.minimumTokens`), over at least 10 lines of code (override with `sonar.cpd.${language}.minimumLines`).
 
 ### XREF
 
