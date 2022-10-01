@@ -10,8 +10,8 @@
 
 | Prolint rule | SQ rule | Comments |
 | -------- | -------- | :--------: |
-| abbrevkwd | AbbreviatedKeywords | :white_check_mark: |
-| abbrevtable | AbbreviatedTableName | :white_check_mark: |
+| abbrevkwd | AbbreviatedKeywords | ✅ |
+| abbrevtable | AbbreviatedTableName | ✅ |
 | alertmessage | | :x: |
 | allfinds | | :x: |
 | andorparens | | :grey_question: |
