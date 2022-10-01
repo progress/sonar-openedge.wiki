@@ -1,4 +1,4 @@
-### Summary of Prolint rules implemented in OE plugin for SonarQube
+### Summary of Prolint rules implemented in CABL
 
 ***
 
