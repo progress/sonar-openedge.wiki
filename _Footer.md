@@ -1,3 +1,3 @@
-<img src="/Riverside-Software/pct/wiki/images/riverside_petit.png">
+<img src="https://riverside-software.fr/wp-content/uploads/LOGO-riverside.svg" />
 
 © Riverside Software 2013-2022
