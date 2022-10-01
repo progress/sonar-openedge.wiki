@@ -1,7 +1,7 @@
 ### Table of contents
 
 * [[Home]]
-* [[Getting started]]
+* [Getting started](Getting-started)
 * [[Features]]
 * [[Prolint rules]]
 * [[Property list]]
