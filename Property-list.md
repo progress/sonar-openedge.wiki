@@ -7,7 +7,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.dotpct`: comma-separated list of .pct directories (if using a different directory in PCTCompile)
 * `sonar.oe.dlc`: OpenEdge installation directory
 * `sonar.oe.propath.dlc=true|false`: append $DLC/gui, $DLC/tty and $DLC/src to the propath
-* `sonar.oe.databases`: comma-separated list of full DF files
+* `sonar.oe.databases`: comma-separated list of full DF files. DB logical name is identical to the file name. This can be overridden by appending `:logicalName` after the file name.
 * `sonar.oe.aliases`: semicolon-separated list of entries, each entry being a comma-separated list of aliases (first entry is the db name)
 * `sonar.oe.file.suffixes`: control file extensions analyzed by the SonarQube scanner (default value: `p,w,i,cls`)
 * `sonar.oe.include.suffixes`: control include file extensions, with no rule execution (default value: `i`)
