@@ -16,7 +16,7 @@ The OpenEdge plugin for SonarQube can be configured through the following proper
 * `sonar.oe.analytics=true|false`: set to false to disable analytics (ping to http://analytics.rssw.eu)
 * `sonar.oe.proparse.error.stacktrace`: set to false to disable full stack trace in case of parser error
 * `sonar.oe.xcode.skip`: set to false to stop the parser when it reaches an xcode'd file. Default behavior converts xcode'd file to a single space character.
-
+* `sonar.oe.rtb`: set to true to enable [Roundtable compatibility mode](Using-CABL-with-Roundtable)
 * `sonar.oe.issues.annotations`: comma-separated list of annotations which can be assigned to code blocks in order to prevent any issue from being reported. Default value is `@InitializeComponent`.
 
 ```
