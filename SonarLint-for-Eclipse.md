@@ -40,7 +40,7 @@ Make sure your project is available on SonarQube (analyzed at least once). Right
 
 * First verify that all databases have a unique identifier. This can be found by executing `FIND FIRST _db.
 MESSAGE _db-guid.` while connected to each database. Any duplicates in the list of GUIDs will probably lead to an inconsistent database schema in SonarLint.
-* Then if databases are connected in TCP/IP, the schema may not be available immediately from Developer Studio. You can use `OpenEdge -> Refresh cache` in Developer Studio to refresh the schema.
+* If using TCP/IP database connections, the schema may not be available immediately from Developer Studio. You can use `OpenEdge -> Refresh cache` in Developer Studio to refresh the schema.
 * You can also delete the `.schema` files in `<project_root>/.sonarlint` to force a refresh during the next analysis
 
 ### Unable to analyze XML XREF due to org.xml.sax.SAXParseException
