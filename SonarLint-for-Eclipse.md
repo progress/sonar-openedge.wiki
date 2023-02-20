@@ -22,7 +22,7 @@ From Progress Developer Studio:
 
 ## Server configuration
 
-Open the 'SonarQube Servers' view, then configure your server connection
+Open the `SonarLint Bindings` view, then configure your server connection:
 
 [[img/sle-server.gif]]
 [:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-server.gif)
