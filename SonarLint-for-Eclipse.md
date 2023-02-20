@@ -14,14 +14,11 @@ In order to install (or upgrade) SonarLint with Progress Developer Studio, pleas
 ⚠️ Plugin can only be executed on PDS 11.7 and 12.x. Your SonarQube instance must run version 2.8.0 (or greater) of the OpenEdge plugin and of the rules plugin. 
 
 From Progress Developer Studio:
-* choose 'Help' -> 'Install new software...'
-* click on 'Add...', then on the 'Archive...' button and select the ZIP file you just downloaded
-* check the two boxes 'SonarLint for Eclipse' and 'Required dependencies'
-* click on 'Next >' and follow the instructions
+* choose `Help` -> `Install new software...`
+* click on `Add...`, then on the `Archive...` button and select the ZIP file you just downloaded
+* check the two boxes `SonarLint for Eclipse` and `Required dependencies`
+* click on `Next >` and follow the instructions
 * restart Progress Developer Studio
-
-[[img/sle-install.gif]]
-[:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-install.gif)
 
 ## Server configuration
 
