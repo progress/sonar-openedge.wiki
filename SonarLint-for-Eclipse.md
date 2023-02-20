@@ -29,8 +29,8 @@ Open the `SonarLint Bindings` view, then configure your server connection:
 
 ## Project configuration
 
-Right-click on your project, and select 'SonarLint' -> 'Bind to a SonarQube project', then attach your OpenEdge project to a SonarQube project using the SonarQube project key.
-Once attached, right-click on the project, and select 'Properties', then SonarLint > Analyzer properties.
+Make sure your project is available on SonarQube (analyzed at least once). Right-click on your project, and select `SonarLint` -> `Bind to SonarQube or SonarCloud`, then attach your OpenEdge project to a SonarQube project using the SonarQube project key.
+Once attached, right-click on the project, and select `Properties`, then `SonarLint` >` Analyzer properties`.
 You'll have to create at least `sonar.sources` and `sonar.oe.propath` properties. 
 
 [[img/sle-attach.gif]]
