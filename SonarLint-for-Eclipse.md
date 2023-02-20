@@ -34,8 +34,6 @@ Make sure your project is available on SonarQube (analyzed at least once). Right
 [[img/sle-attach.gif]]
 [:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-attach.gif)
 
-The properties list is available: [[Property-list]]
-
 ## FAQ and tips
 
 ### Source code can't be parsed because of missing &lt;table&gt;
