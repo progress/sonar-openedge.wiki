@@ -63,7 +63,12 @@ SonarLint annotations can be configured in the Eclipse preferences, section Gene
 
 ## SonarLint on PDSOE 11.7 and connected to SonarQube 9.x
 
-As PDSOE 11.7 is based on Eclipse 4.5 (released in 2015), there is a small incompatibility between SonarLint and Eclipse secure storage. If you have an error message when trying to connect to the remote SonarQube server, then you should delete the existing secure storage:
+As PDSOE 11.7 is based on Eclipse 4.5 (released in 2015) and Java 8, there is an incompatibility between SonarLint and Eclipse secure storage. If you have an error message when trying to connect to the remote SonarQube server, then you should delete the existing secure storage:
  * Open Eclipse preferences
  * Section General > Security > Secure Storage, then Contents tab
  * Select existing "Default Secure Storage" and click on Delete
+
+## SonarLint on PDSOE 11.7 and connected to SonarQube 10.x
+
+While not recommended, you can use the latest version of SonarLint (6.2.2238) to connect to SonarQube 10.x from PDSOE 11.7. This has been tested up to 10.3 ; ugly workarounds had to be found to keep PDSOE compatible with SonarLint, and higher version of SonarQube will probably break additional things. 
+
