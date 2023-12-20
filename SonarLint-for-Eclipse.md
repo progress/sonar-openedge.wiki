@@ -11,7 +11,7 @@ In order to install (or upgrade) SonarLint with Progress Developer Studio, pleas
 
 🚯 Please don't report issues to the public mailing lists of SonarLint, as this is not a supported configuration.
 
-⚠️ Plugin can only be executed on PDS 11.7 and 12.x. Your SonarQube instance must run version 2.8.0 (or greater) of the OpenEdge plugin and of the rules plugin. 
+⚠️ Plugin can only be executed on PDS 11.7 and 12.2+. CABL version 2.17 (or more recent) is required.
 
 From Progress Developer Studio:
 * choose `Help` -> `Install new software...`
