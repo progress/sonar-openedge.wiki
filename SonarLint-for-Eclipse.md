@@ -86,5 +86,5 @@ As PDSOE 11.7 is based on Eclipse 4.5 (released in 2015) and Java 8, there is an
 
 ## SonarLint on PDSOE 11.7 and connected to SonarQube 10.x
 
-While not recommended, you can use the latest version of SonarLint (6.2.2238) to connect to SonarQube 10.x from PDSOE 11.7. This has been tested up to 10.3 ; ugly workarounds had to be found to keep PDSOE compatible with SonarLint, and higher version of SonarQube will probably break additional things. 
+While not recommended, you can use the latest version of SonarLint (6.2.2244) to connect to SonarQube 10.x from PDSOE 11.7. This has been tested up to 10.3 ; ugly workarounds had to be found to keep PDSOE compatible with SonarLint, and higher version of SonarQube will probably break additional things. 
 
