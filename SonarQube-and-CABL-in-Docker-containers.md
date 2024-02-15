@@ -11,7 +11,7 @@ volumes:
 
 services:
   sonarqube:
-    image: sonarqube:8.9-developer # use 8.9-community if you don't have a license for SonarQube developer edition
+    image: sonarqube:9.9.4-developer # use 9.9.4-community if you don't have a license for SonarQube developer edition
     restart: always
     volumes:
     - sonarqube-data:/opt/sonarqube/data
@@ -42,14 +42,14 @@ volumes:
 
 services:
   postgres:
-    image: postgres:12.1-alpine
+    image: postgres:12.4-alpine
     restart: always
     volumes:
     - postgres-db:/var/lib/postgresql/data
     environment:
     - POSTGRES_PASSWORD=sonarqube
   sonarqube:
-    image: sonarqube:8.9-community
+    image: sonarqube:9.9.4-community
     restart: always
     volumes:
     - sonarqube-data:/opt/sonarqube/data
