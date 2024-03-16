@@ -42,7 +42,7 @@ volumes:
 
 services:
   postgres:
-    image: postgres:12.4-alpine
+    image: postgres:12.14-alpine
     restart: always
     volumes:
     - postgres-db:/var/lib/postgresql/data
