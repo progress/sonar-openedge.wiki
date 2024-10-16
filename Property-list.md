@@ -63,7 +63,7 @@ sonar.oe.module2.propath=src/acct/inc,src/general
 * `sonar.oe.preprocessor.proversion`: can be set to any value. Default value is `11.7`.
 * `sonar.oe.preprocessor.batch-mode`: can be set to true or false. Default value is `true`.
 * `sonar.oe.preprocessor.process-architecture`: can be set to any value. Default value is `64`.
-* `sonar.oe.proparse.tokenStartChars`: comma-separated list of chars that can start function or procedure names. Valid characters are `&`, `/`, `^`, `;`, `*`, `!`, `#`, `%` and backtick. Default value is empty.
+* `sonar.oe.proparse.tokenStartChars`: list of characters (no separator) that can start function or procedure names. Valid characters are `&`, `/`, `^`, `;`, `*`, `!`, `#`, `%` and backtick. Default value is empty.
 
 ### AST and rules
 
