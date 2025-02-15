@@ -1,18 +1,18 @@
 ## SonarQube server installation
 
 * The installation guide is available [here](https://docs.sonarsource.com/sonarqube-server/latest/try-out-sonarqube/).
-* The OpenEdge plugin is supported on 8.9 (previous LTS), 9.9 (current LTS), and 10.8 (current dev version). The recommended version is 9.9 LTS. ⚠️ Do not use SQ 10.x if you're still using PDSOE 11.7.
+* The OpenEdge plugin is supported on 9.9 (previous LTS), 10.8, 2025.1 (current LTS). The recommended version is 2025.1 LTS.
 
 Once SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from [the releases page](https://github.com/Riverside-Software/sonar-openedge/releases/latest). Installation is done by dropping the JAR files into `$SONAR_HOME/extensions/downloads`. **The two commercial sets of rules (riverside-rules and cabl-security-rules package) require a license. Don't install those JAR files if you want to work only with the open-source part**.
 
-Starting from SonarQube 8.9, a warning message is displayed when installing external plugins:
+A warning message is displayed when installing external plugins:
 ```
 Plugins are not provided by SonarSource and are therefore installed at your own risk.
 SonarSource disclaims all liability for installing and using such plugins.
 ```
 As CABL is not maintained by SonarSource, you have to acknowledge the risk.
 
-After having restarting SonarQube, you should see the plugins in the Update Center:
+After having restarting SonarQube, you should see the plugins in the Marketplace:
 [[img/updatecenter.png]]
 
 ## Getting an evaluation license for the commercial rules
@@ -27,7 +27,13 @@ Then click on the `Acquire or renew licenses for this server` link, create a new
 
 [[img/oerules-lic03.png]]
 
+Paste the license key in the "Update license key" textbox, then click on "Upload license"
+
 [[img/oerules-lic04.png]]
+
+Your licenses will be immediately visible in the list!
+
+[[img/oerules-lic05.png]]
 
 ## Build process using Ant and PCT
 
@@ -95,7 +101,7 @@ sonar.oe.cpd.debug=false
 # Set to true to generate AST for each file in .proparse subdirectory
 sonar.oe.proparse.debug=false
 # Default extensions are .p, .w, .i and .cls. Use this option if you have additional extensions to analyze
-# sonar.oe.file.suffixes=p,w,t
+# sonar.oe.file.s uffixes=p,w,t
 # Comma-separated list of directories where *.out files will be parsed for code coverage
 sonar.oe.coverage.profiler.dirs=target/profiler
 # Analytics data (number of OE files analyzed + timings) sent by default to Riverside Software. Set property to false to disable data collection
