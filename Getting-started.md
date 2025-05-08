@@ -117,3 +117,8 @@ sonar-scanner
 ```
 
 Depending on the size of the project, you may have to increase -Xmx parameter. A standard setting for 10k files in the codebase is `-Xmx2048m`.
+
+## Upgrading CABL plugins
+
+Releases are always pushed to [GitHub](https://github.com/Riverside-Software/sonar-openedge/releases/)
+Drop the 2 (or 3 if you use the Security Rules) JAR files (not the ZIP files) to $SONAR_HOME/extensions/downloads and restart the SonarQube instance.
