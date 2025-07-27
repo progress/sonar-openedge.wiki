@@ -62,7 +62,21 @@ SonarLint annotations can be configured in the Eclipse preferences, section Gene
 
 [[img/annotations.png]]
 
-## SonarLint on PDSOE 12.7+
+## SonarLint on PDSOE 12.8
+
+The SonarLint Rule Description view shows erratic behavior when displaying description (missing sections among other things). PDSOE defines Edge as the default browser in Eclipse, which has known limitations when it's embedded as a view. Edge is only used to display the Progress welcome page. Reverting to the default browser will solve the problem. This can be done by commenting line 31 in `%DLC%\oeide\launchPDSOE.bat`:
+```
+REM If edge is found in the machine and is of not server we will set default browser as edge
+IF %foundEdge% == true (
+   echo "Microsoft Edge browser exists.Configuring default as Microsoft Edge"
+   find "-Dorg.eclipse.swt.browser.DefaultType" %DLC%/oeide/eclipse/eclipse.ini >NUL
+   REM Add REM at the beginning of next line
+   if errorlevel  1 ECHO -Dorg.eclipse.swt.browser.DefaultType="edge">>%DLC%/oeide/eclipse/eclipse.ini
+)
+```
+
+
+## SonarLint on PDSOE 12.7
 
 Starting from PDSOE 12.7, the SonarLint Rule Description view can't be displayed, and throws an exception in the SonarLint Console:
 ```
