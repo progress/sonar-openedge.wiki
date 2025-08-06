@@ -67,7 +67,8 @@ sonar.oe.module2.propath=src/acct/inc,src/general
 
 ### AST and rules
 
-* `sonar.oe.proparse.debug`: generate HTML description of abstract syntax tree of each OpenEdge procedure. Files are generated in `.proparse` directory
+* `sonar.oe.proparse.debug=true|false`: generate HTML description of abstract syntax tree of a list OpenEdge procedures. Files are generated in `.proparse` directory
+* `sonar.oe.proparse.debug.includes`: comma-separated list of patterns for `sonar.oe.proparse.debug`. Empty property means that no debug output will be generated
 * `sonar.oe.skipProparse`: skip abstract syntax tree generation and rules execution on OpenEdge procedures and classes
 * `sonar.oe.proparse.recover`: set to true to allow token injection / deletion when parsing code
 
