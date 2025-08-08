@@ -1,7 +1,7 @@
 ## SonarQube server installation
 
 * The installation guide is available [here](https://docs.sonarsource.com/sonarqube-server/latest/try-out-sonarqube/).
-* The OpenEdge plugin is supported on 9.9 (previous LTS), 10.8, 2025.1 (current LTA) and 2025.2. The recommended version is 2025.1.
+* The OpenEdge plugin is supported on 9.9 (previous LTS) up to 2025.4 (Developer, Enterprise, DataCenter Edition) and 2025.8 (Community Edition). As of today, the recommended version is 2025.4.
 
 Once SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from [the releases page](https://github.com/Riverside-Software/sonar-openedge/releases/latest). Installation is done by dropping the JAR files into `$SONAR_HOME/extensions/downloads`. **The two commercial sets of rules (riverside-rules and cabl-security-rules package) require a license. Don't install those JAR files if you want to work only with the open-source part**.
 
