@@ -1,4 +1,4 @@
-The OpenEdge plugin for SonarQube can be configured through the following properties (on top of the [standard SonarQube properties](http://docs.sonarqube.org/display/SONAR/Analysis+Parameters)):
+The OpenEdge plugin for SonarQube can be configured through the following properties (on top of the [standard SonarQube properties](https://docs.sonarsource.com/sonarqube-server/latest/analyzing-source-code/analysis-parameters/)):
 
 ### General
 
