@@ -7,8 +7,8 @@ OpenEdge code can't be checked in SonarLint for Eclipse without a SonarQube serv
 
 In order to install (or upgrade) SonarLint with Progress Developer Studio, please download the right version:
 * For Developer Studio 11.7: [Version 6.2.2258](https://github.com/Riverside-Software/sonar-openedge/releases/download/V2.27.1/org.sonarlint.eclipse.site-6.2.2258.zip)
-* For Developer Studio 12.2: [Version 11.10.5104](https://github.com/Riverside-Software/sonar-openedge/releases/download/V3.3.0/org.sonarlint.eclipse.site-11.10.5104-unsigned.zip)
-* For Developer Studio 12.8: [Version 11.10.5104](https://github.com/Riverside-Software/sonar-openedge/releases/download/V3.3.0/org.sonarlint.eclipse.site-11.10.5104.zip)
+* For Developer Studio 12.2: [Version 11.13.5403](https://github.com/Riverside-Software/sonar-openedge/releases/download/V3.3.1/org.sonarlint.eclipse.site-11.13.5403-unsigned.zip)
+* For Developer Studio 12.8: [Version 11.13.5403](https://github.com/Riverside-Software/sonar-openedge/releases/download/V3.3.1/org.sonarlint.eclipse.site-11.13.5403.zip)
 
 🚯 Please don't report issues to the public mailing lists of SonarLint, as this is not a supported configuration.
 
