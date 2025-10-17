@@ -76,22 +76,6 @@ IF %foundEdge% == true (
 ```
 
 
-## SonarLint on PDSOE 12.7
-
-Starting from PDSOE 12.7, the SonarLint Rule Description view can't be displayed, and throws an exception in the SonarLint Console:
-```
-Unable to open external browser
-java.net.MalformedURLException: unknown protocol: data
-	at java.base/java.net.URL.<init>(URL.java:681)
-	at java.base/java.net.URL.<init>(URL.java:569)
-	at java.base/java.net.URL.<init>(URL.java:516)
-    ...
-```
-PDSOE defines Edge as the default browser in Eclipse, which has known limitations when it's embedded as a view. Edge is only used to display the Progress welcome page. Reverting to the default browser will solve the problem. This can be done by removing the following line in `%DLC%\oeide\eclipse\eclipse.ini`:
-```
--Dorg.eclipse.swt.browser.DefaultType="edge"
-```
-
 ## SonarLint on PDSOE 11.7 and connected to SonarQube 9.x
 
 As PDSOE 11.7 is based on Eclipse 4.5 (released in 2015) and Java 8, there is an incompatibility between SonarLint and Eclipse secure storage. If you have an error message when trying to connect to the remote SonarQube server, then you should delete the existing secure storage:
