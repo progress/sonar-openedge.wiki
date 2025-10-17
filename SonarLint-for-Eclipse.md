@@ -17,20 +17,14 @@ In order to install (or upgrade) SonarLint with Progress Developer Studio, pleas
 From Progress Developer Studio:
 * choose `Help` -> `Install new software...`
 * click on `Add...`, then on the `Archive...` button and select the ZIP file you just downloaded
-* check the two boxes `SonarLint for Eclipse` and `Required dependencies`
+* check the two boxes `SonarLint for Eclipse` and `SonarLint for Eclipse Source code`
 * click on `Next >` and follow the instructions
 * restart Progress Developer Studio
 
 ## Server configuration
 
-Open the `SonarLint Bindings` view, then configure your server connection:
-
-[[img/sle-server.gif]]
-[:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-server.gif)
-
-## Project configuration
-
-Make sure your project is available on SonarQube (analyzed at least once). Right-click on your project, and select `SonarLint` -> `Bind to SonarQube or SonarCloud`, then attach your OpenEdge project to a SonarQube project using the SonarQube project key.
+Open the `SonarQube Bindings` view, then configure your server connection attach your OpenEdge project to a SonarQube project using the SonarQube project key.
+Make sure your project is available on SonarQube (analyzed at least once) :
 
 [[img/sle-attach.gif]]
 [:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-attach.gif)
@@ -50,7 +44,7 @@ If workspace option `Build automatically` (from `Project` menu) is unset, and `C
 
 ## In trouble?
 
-In case you don't see any issue reported in your source code, then you should enable 'Analysis log' and 'Verbose output' in the SonarLint Console (from Console view).
+In case you don't see any issue reported in your source code, then you should enable 'Verbose output' in the SonarLint Console (from Console view).
 
 [[img/sl-console1.png]]
 
