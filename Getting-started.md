@@ -42,7 +42,7 @@ The OpenEdge plugins only work if you build your applications using Ant and PCT,
 ### First step - Build
  
 ```xml
-<PCTCompile destdir="target/build" listing="true" xmlXref="true" keepXref="true" relativePaths="true">
+<PCTCompile destdir="target/build" listing="true" xmlXref="true" keepXref="true" relativePaths="true" requireFullKeywords="true">
   <fileset dir="src/openedge" includes="**/*.p,**/*.w,**/*.cls" />
   <propath location="src/openedge" />
   <DBConnection dbName="xxx" dbDir="db" singleUser="true" />
