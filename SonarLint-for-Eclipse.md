@@ -7,11 +7,11 @@ OpenEdge code can't be checked in SonarLint for Eclipse without a SonarQube serv
 
 In order to install (or upgrade) SonarLint with Progress Developer Studio, please download the right version:
 * For Developer Studio 12.2: [Version 12.6.7702](https://github.com/Riverside-Software/sonarlint-eclipse/releases/download/v12.6.7702/org.sonarlint.eclipse.site-12.6.7702-unsigned.zip)
-* For Developer Studio 12.8: [Version 12.6.7702](https://github.com/Riverside-Software/sonarlint-eclipse/releases/download/v12.6.7702/org.sonarlint.eclipse.site-12.6.7702.zip)
+* For Developer Studio 12.8 and 13.0: [Version 12.6.7702](https://github.com/Riverside-Software/sonarlint-eclipse/releases/download/v12.6.7702/org.sonarlint.eclipse.site-12.6.7702.zip)
 
 🚯 Please don't report issues to the public mailing lists of SonarLint, as this is not a supported configuration.
 
-⚠️ Plugin can only be executed on PDS 11.7, 12.2 and 12.8. CABL version 2.17 (or more recent) is required.
+⚠️ Plugin can only be executed on PDSOE 12.2, 12.8 and 13.0. CABL version 3.0 (or more recent) is required.
 
 From Progress Developer Studio:
 * choose `Help` -> `Install new software...`
