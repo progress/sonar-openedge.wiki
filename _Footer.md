@@ -1,3 +1,3 @@
-<img src="https://riverside-software.fr/wp-content/uploads/LOGO-riverside.svg" />
+<img src="img/progress_logo_small.png" />
 
-© Riverside Software 2013-2025
+© Riverside Software 2013-2026
