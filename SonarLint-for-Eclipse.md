@@ -26,7 +26,7 @@ Open the `SonarQube Bindings` view, then configure your server connection attach
 Make sure your project is available on SonarQube (analyzed at least once) :
 
 [[img/sle-attach.gif]]
-[:link: Open image](https://github.com/Riverside-Software/sonar-openedge/wiki/img/sle-attach.gif)
+[:link: Open image](https://github.com/progress/sonar-openedge/wiki/img/sle-attach.gif)
 
 ## FAQ and tips
 

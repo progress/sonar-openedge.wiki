@@ -72,4 +72,4 @@ services:
 
 ## Install CABL
 
-Once SonarQube is up and running, copy the JAR files from the [latest release](https://github.com/Riverside-Software/sonar-openedge/releases) to the `downloads` directory of your `sonarqube-extensions` Docker volume, and restart the instance. You'll then be able to install your license using the [standard process](https://github.com/Riverside-Software/sonar-openedge/wiki/Getting-started#getting-an-evaluation-license-for-the-commercial-rules)
+Once SonarQube is up and running, copy the JAR files from the [latest release](https://github.com/progress/sonar-openedge/releases) to the `downloads` directory of your `sonarqube-extensions` Docker volume, and restart the instance. You'll then be able to install your license using the [standard process](https://github.com/progress/sonar-openedge/wiki/Getting-started#getting-an-evaluation-license-for-the-commercial-rules)

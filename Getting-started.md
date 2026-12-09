@@ -3,7 +3,7 @@
 * The installation guide is available [here](https://docs.sonarsource.com/sonarqube-server/latest/try-out-sonarqube/).
 * The OpenEdge plugin is supported on 2025.x (previous LTA), 2026.1.x and higher (Developer, Enterprise, DataCenter Edition) and 2026.7 (Community Edition). As of today, the recommended version is 2026.1 DE/EE.
 
-Once SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from [the releases page](https://github.com/Riverside-Software/sonar-openedge/releases/latest). Installation is done by dropping the JAR files into `$SONAR_HOME/extensions/downloads`. **The two commercial sets of rules (riverside-rules and cabl-security-rules package) require a license. Don't install those JAR files if you want to work only with the open-source part**.
+Once SonarQube is up and running, you can download and install the OpenEdge plugin and Riverside rules from [the releases page](https://github.com/progress/sonar-openedge/releases/latest). Installation is done by dropping the JAR files into `$SONAR_HOME/extensions/downloads`. **The two commercial sets of rules (riverside-rules and cabl-security-rules package) require a license. Don't install those JAR files if you want to work only with the open-source part**.
 
 A warning message is displayed when installing external plugins:
 ```
@@ -120,5 +120,5 @@ Depending on the size of the project, you may have to increase -Xmx parameter. A
 
 ## Upgrading CABL plugins
 
-* Releases are always pushed to [GitHub](https://github.com/Riverside-Software/sonar-openedge/releases/)
+* Releases are always pushed to [GitHub](https://github.com/progress/sonar-openedge/releases/)
 * Drop the 2 (or 3 if you use the Security Rules) JAR files (not the ZIP files) to $SONAR_HOME/extensions/downloads and restart the SonarQube instance.
