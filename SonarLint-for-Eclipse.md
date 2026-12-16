@@ -11,7 +11,7 @@ In order to install (or upgrade) SonarLint with Progress Developer Studio, pleas
 
 🚯 Please don't report issues to the public mailing lists of SonarLint, as this is not a supported configuration.
 
-⚠️ Plugin can only be executed on PDSOE 12.2, 12.8 and 13.0. CABL version 3.0 (or more recent) is required.
+⚠️ Plugin can only be executed on PDSOE 12.2, 12.8 and 13.1. CABL version 3.0 (or more recent) is required.
 
 From Progress Developer Studio:
 * choose `Help` -> `Install new software...`
